@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mystery Prize Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <div class="game-container">
+    <!-- INTRO -->
+    <div id="intro">
+      <h1>&#127942; Mystery Prize Game</h1>
+      <p class="subtitle">Complete 3 challenges to unlock the secret prize!</p>
+      <div class="challenge-box">
+        <p style="color:#ccc; font-size:0.95rem; margin-bottom: 18px;">
+          &#127183; <strong>Level 1</strong> &mdash; Memory Match<br>
+          &#129518; <strong>Level 2</strong> &mdash; Speed Math<br>
+          &#9889; <strong>Level 3</strong> &mdash; Reaction Test
+        </p>
+        <button class="start-btn" onclick="startGame()">LET'S GO!</button>
+      </div>
+    </div>
+
+    <!-- GAME AREA -->
+    <div id="gameArea" class="hidden">
+      <h1>&#127942; Mystery Prize Game</h1>
+      <div class="level-indicator" id="levelDots"></div>
+      <div class="challenge-box" id="challengeBox"></div>
+    </div>
+
+    <!-- WIN SCREEN -->
+    <div id="winScreen" class="hidden win-screen">
+      <div class="confetti-emoji">&#127881;</div>
+      <div class="win-title" style="background: linear-gradient(135deg, #ffd200, #f7971e); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+        YOU WON!
+      </div>
+      <p style="color:#aaa; margin-bottom:5px;">Your secret prize is...</p>
+      <div class="prize-reveal" id="prizeText"></div>
+      <div>
+        <span class="confetti-emoji" style="animation-delay:0.1s">&#127882;</span>
+        <span class="confetti-emoji" style="animation-delay:0.2s">&#10024;</span>
+        <span class="confetti-emoji" style="animation-delay:0.3s">&#129351;</span>
+        <span class="confetti-emoji" style="animation-delay:0.2s">&#10024;</span>
+        <span class="confetti-emoji" style="animation-delay:0.1s">&#127882;</span>
+      </div>
+      <button class="play-again-btn" onclick="location.reload()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="js/particles.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

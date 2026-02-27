@@ -1,0 +1,19 @@
+{
+  "name": "mystery-prize-game",
+  "version": "1.0.0",
+  "description": "A 3-level mystery prize game featuring Memory Match, Speed Math, and Reaction Test challenges.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "game",
+    "puzzle",
+    "memory",
+    "reaction",
+    "math"
+  ],
+  "author": "",
+  "license": "MIT"
+}
